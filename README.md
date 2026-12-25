@@ -23,6 +23,8 @@
 
 <br/><br/>
 
+</div>
+
 ### ✍️ Random Dev Quote
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" width="75%" />
