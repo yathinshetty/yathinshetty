@@ -23,15 +23,8 @@
 
 <br/><br/>
 
-</div>
-
 ### ✍️ Random Dev Quote
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" width="75%" />
 
-<br/>
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yathinshetty&theme=transparent&hide_border=true&include_all_commits=true&count_private=false&layout=compact" width="50%" />
-
-
-
+</div>
