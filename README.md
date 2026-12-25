@@ -17,15 +17,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yathinshetty&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=false" width="49%" />
+<img src="https://github-readme-stats.shion.dev/api?username=yathinshetty&theme=transparent&hide_border=true&include_all_commits=true&count_private=false" width="49%" />
 
 <img src="https://streak-stats.demolab.com/?user=yathinshetty&theme=transparent&hide_border=true" width="49%" />
 
 <br/><br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" width="75%" />
-
-</div>
 
 ### ✍️ Random Dev Quote
 
