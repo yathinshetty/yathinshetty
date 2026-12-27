@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 # 💫 About Me:
-### 👋 About Me<br><br>I'm Yathin AG, a Computer Science Engineering student passionate about technology and building meaningful digital solutions.<br><br>- 💻 Interested in Software Development, Artificial Intelligence & Backend Technologies.<br>- 🚀 Experienced in building web applications and practical software projects.<br>- 🧠 Passionate about problem-solving and exploring innovative technologies.<br>- ⚙️ Interested in Java, APIs, Linux, Cloud Computing & DevOps.<br>- 🎯 Focused on creating impactful projects and growing as a Software Engineer.<br>-⚡ Fun fact: I love turning ideas into real-world applications.
+I'm Yathin AG, a Computer Science Engineering student passionate about technology and building meaningful digital solutions.<br><br>- 💻 Interested in Software Development, Artificial Intelligence & Backend Technologies.<br>- 🚀 Experienced in building web applications and practical software projects.<br>- 🧠 Passionate about problem-solving and exploring innovative technologies.<br>- ⚙️ Interested in Java, APIs, Linux, Cloud Computing & DevOps.<br>- 🎯 Focused on creating impactful projects and growing as a Software Engineer.<br>-⚡ Fun fact: I love turning ideas into real-world applications.
 
 
 ## 🌐 Socials:
